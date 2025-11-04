@@ -15,14 +15,14 @@ export default function Header() {
           </h1>
         </Link>
 
-        <div className="flex justify-end gap-2">
+        <div className="flex justify-end gap-2 max-lg:hidden">
           <Suspense fallback={<Skeleton className="h-10 w-60" />}>
             <SearchInput />
           </Suspense>
           <Nav />
         </div>
 
-        <div className="lg:hidden">
+        <div className="lg:hidden ml-auto">
           <Menu />
         </div>
       </div>
